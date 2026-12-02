@@ -1,0 +1,4 @@
+position,maturity_years,coupon_percent,signed_face_usd,pv_usd,parallel_dv01_usd
+Bond A (demo),2.0,4.125,2000000,1995252.89,379.19
+Bond B (demo),5.0,4.0,3000000,2949206.76,1323.42
+Bond C (demo short),10.0,4.6,-1000000,-1001599.28,-800.41

@@ -1,0 +1,38 @@
+{
+  "valuation_date": "2024-12-31",
+  "net_present_value_usd": 3942860.36,
+  "parallel_dv01_usd": 902.2114,
+  "sum_keyrate_dv01_usd": 902.2114,
+  "keyrate_parallel_residual_usd": 6.2e-05,
+  "scenario_results": [
+    {
+      "scenario": "Parallel +100 bp",
+      "shocked_pv_usd": 3852788.6,
+      "fully_repriced_pnl_usd": -90071.77,
+      "keyrate_linear_pnl_usd": -90221.14,
+      "nonlinear_residual_usd": 149.37
+    },
+    {
+      "scenario": "Parallel \u2212100 bp",
+      "shocked_pv_usd": 4033108.16,
+      "fully_repriced_pnl_usd": 90247.79,
+      "keyrate_linear_pnl_usd": 90221.14,
+      "nonlinear_residual_usd": 26.65
+    },
+    {
+      "scenario": "Steepener short \u221250 / long +75 bp",
+      "shocked_pv_usd": 3983787.84,
+      "fully_repriced_pnl_usd": 40927.47,
+      "keyrate_linear_pnl_usd": 41053.45,
+      "nonlinear_residual_usd": -125.98
+    },
+    {
+      "scenario": "Flattener short +75 / long \u221250 bp",
+      "shocked_pv_usd": 3888209.07,
+      "fully_repriced_pnl_usd": -54651.29,
+      "keyrate_linear_pnl_usd": -55094.12,
+      "nonlinear_residual_usd": 442.83
+    }
+  ],
+  "positions_are_demo": true
+}

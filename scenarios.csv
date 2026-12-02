@@ -1,0 +1,5 @@
+scenario,shocked_pv_usd,fully_repriced_pnl_usd,keyrate_linear_pnl_usd,nonlinear_residual_usd
+Parallel +100 bp,3852788.6,-90071.77,-90221.14,149.37
+Parallel −100 bp,4033108.16,90247.79,90221.14,26.65
+Steepener short −50 / long +75 bp,3983787.84,40927.47,41053.45,-125.98
+Flattener short +75 / long −50 bp,3888209.07,-54651.29,-55094.12,442.83
